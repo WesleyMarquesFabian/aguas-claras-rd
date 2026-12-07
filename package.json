@@ -1,0 +1,24 @@
+{
+  "name": "aguas-claras",
+  "version": "2.0.0",
+  "description": "Agua Clara RD - página web con API (Express) y base de datos SQLite",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test tests/api.test.js tests/operaciones.test.js tests/logistica.test.js tests/licencias.test.js tests/negocios.test.js tests/averias.test.js tests/cloud.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "better-sqlite3": "^12.0.0",
+    "express": "^4.21.0",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "optionalDependencies": {
+    "geoip-lite": "^1.4.10"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

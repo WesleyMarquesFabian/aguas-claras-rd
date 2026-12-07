@@ -1,0 +1,52 @@
+WEBVTT
+
+1
+00:00:01.400 --> 00:00:02.640
+Agua Clara RD.
+
+2
+00:00:03.090 --> 00:00:05.880
+Tecnología al servicio de nuestra comunidad.
+
+3
+00:00:07.330 --> 00:00:12.260
+En Santo Domingo, una fuga en la calle
+o la falta de agua afecta a muchas familias.
+
+4
+00:00:12.710 --> 00:00:15.460
+Y reportar el problema no siempre es sencillo.
+
+5
+00:00:15.910 --> 00:00:18.830
+Saber si alguien lo está atendiendo, todavía menos.
+
+6
+00:00:20.280 --> 00:00:27.960
+Agua Clara RD es una plataforma web donde la ciudadanía reporta
+averías y consulta el estado de su reporte con un código.
+
+7
+00:00:28.410 --> 00:00:36.310
+Por dentro, el personal organiza las operaciones, gestiona materiales,
+equipos e inventario, y conserva el historial de cada acción.
+
+8
+00:00:37.760 --> 00:00:44.390
+El portal ciudadano y el panel administrativo se conectan a
+una API REST, que valida los permisos y las reglas.
+
+9
+00:00:44.840 --> 00:00:52.290
+La API guarda todo en una base de datos,
+incluida la gestión logística: solicitudes, inventario, entregas y mantenimiento.
+
+10
+00:00:53.740 --> 00:01:00.120
+Este proyecto académico fue desarrollado por el Grupo
+6, de la Universidad APEC, en Ingeniería de Software.
+
+11
+00:01:00.570 --> 00:01:02.270
+Gracias por acompañarnos.
+

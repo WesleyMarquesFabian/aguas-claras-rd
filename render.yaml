@@ -1,0 +1,28 @@
+# Blueprint de Render (Épica 5 · HU-5.1/5.2/5.4). Despliegue reproducible: «New → Blueprint» y elegir este repositorio.
+# Las claves marcadas `sync: false` NO viven en el repositorio: se escriben en el panel de Render al crear el servicio.
+services:
+  - type: web
+    name: agua-clara-rd
+    runtime: node
+    plan: starter            # el disco persistente requiere un plan de pago; con `free` el sistema de archivos es efímero (ver docs/epica-5)
+    region: oregon
+    buildCommand: npm ci
+    startCommand: node server/index.js
+    healthCheckPath: /health # Render reinicia/retira la instancia si /health deja de responder
+    autoDeploy: true
+    disk:
+      name: datos
+      mountPath: /var/data   # aquí vive la base SQLite
+      sizeGB: 1
+    envVars:
+      - { key: NODE_VERSION, value: 22 }
+      - { key: NODE_ENV, value: production }
+      - { key: DB_FILE, value: /var/data/aguas-claras.db }
+      - { key: SEED_DEMO, value: "0" }        # producción sin cuentas de demostración
+      - { key: MODO_DEMO, value: "0" }
+      - { key: COOKIE_SECURE, value: "1" }     # Render sirve HTTPS
+      - { key: TRUST_PROXY, value: "1" }
+      - { key: ADMIN_EMAIL, sync: false }      # primer Super Administrador
+      - { key: ADMIN_PASSWORD, sync: false }
+      - { key: LICENCIAS_CLAVE, generateValue: true }  # clave de cifrado de secretos (se conserva entre despliegues)
+      - { key: CLOUD_CI_TOKEN, sync: false }   # opcional: permite que GitHub Actions registre ejecuciones

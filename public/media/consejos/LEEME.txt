@@ -1,0 +1,5 @@
+FOTOS PARA LA SECCIÓN CONSEJOS
+Coloca aquí fotografías propias o con licencia libre (Wikimedia Commons, Unsplash, Pexels, etc.), en JPG de 800x500 px y menos de 120 KB cada una.
+Nombres esperados. Después de copiar las fotos, agrega sus nombres (sin .jpg) a la lista FOTOS de public/js/app.js; las tarjetas sin foto usan su ilustración:
+grifo.jpg  fugas.jpg  reporte.jpg  avisos.jpg  hogar.jpg  tuberias.jpg  reparacion.jpg  ambiente.jpg
+Guarda la fuente y la licencia de cada foto en el CHANGELOG o en la documentación.

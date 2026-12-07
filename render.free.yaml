@@ -1,0 +1,21 @@
+# Blueprint de Render para DEMOSTRACIÓN con el plan GRATUITO (sin disco persistente).
+# Los datos se reinician cuando el servicio se duerme o se reinicia; con SEED_DEMO=1 se vuelven a crear las cuentas de demostración.
+# Uso: en Render, New -> Blueprint, elegir el repositorio y, en "Blueprint file path", escribir render.free.yaml
+services:
+  - type: web
+    name: agua-clara-rd-demo
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm ci
+    startCommand: node server/index.js
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - { key: NODE_VERSION, value: 22 }
+      - { key: NODE_ENV, value: production }
+      - { key: SEED_DEMO, value: "1" }
+      - { key: MODO_DEMO, value: "1" }
+      - { key: COOKIE_SECURE, value: "1" }
+      - { key: TRUST_PROXY, value: "1" }
+      - { key: LICENCIAS_CLAVE, generateValue: true }
